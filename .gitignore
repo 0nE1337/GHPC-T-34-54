@@ -1,0 +1,14 @@
+/bin/
+/obj/
+/Release/
+/.vs/
+*.user
+*.log
+
+/UnityProject/Library/
+/UnityProject/Logs/
+/UnityProject/Temp/
+/UnityProject/UserSettings/
+
+/*.zip
+!/T-34-54-0.1.34.zip

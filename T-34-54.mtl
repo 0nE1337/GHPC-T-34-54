@@ -1,0 +1,142 @@
+# Blender 4.3.2 MTL File: 'None'
+# www.blender.org
+
+newmtl 04ed4f69-95a9-470f-bb88-9d3b65c61206
+Ns 100.000015
+Ka 1.000000 1.000000 1.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/t_34_85_zis_53_body_c.jpg
+map_Ks textures/t_34_85_zis_53_body_n_s.jpg
+map_Ke textures/t_34_85_zis_53_body_c.jpg
+
+newmtl 12dc93fd-96da-4d89-990c-fc58a0d90701
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/t_54_1947_turret_c_ussr_camo_green.jpg
+map_Ks textures/t_54_1947_turret_n_s.jpg
+
+newmtl 181982df-6c00-4e76-900a-0aa1bcdd7909
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd textures/t_34_85_zis_53_body_c.jpg
+map_Ks textures/t_34_85_zis_53_body_n_s.jpg
+map_d textures/t_34_85_zis_53_body_c_a.png
+
+newmtl 41df8c3e-099b-4a31-8575-cdcc4d332c5b
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/ussr_mg_dt_c_ussr_mg_dt_c.jpg
+map_Ks textures/ussr_mg_dt_n_s.jpg
+
+newmtl 4a614adb-563a-45e9-b7c0-820911d0bee9
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/mg_sgmt_c.jpg
+map_Ks textures/mg_sgmt_n_s.jpg
+
+newmtl 64cc889f-ad27-4475-b0c9-02723dcc0b19
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/rifled_barrel_c_c.jpg
+map_Ks textures/rifled_barrel_c_n_s.jpg
+
+newmtl 7916bdc3-db14-4d07-adad-48529597169e
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/ussr_mg_mount_t_54_c_ussr_camo_green.jpg
+map_Ks textures/ussr_mg_mount_t_54_n_s.jpg
+
+newmtl 89b024c9-3af8-44bc-b6f8-626efeb5f62d
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd textures/mg_dshkm_ammo_c.jpg
+map_Ks textures/mg_dshkm_ammo_n_s.jpg
+map_d textures/mg_dshkm_ammo_c_a.png
+
+newmtl 8ee0d456-9631-4be5-b9f4-0eee0e0b848c
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd textures/ussr_t_34_1944_track_c.jpg
+map_Ks textures/ussr_t_34_1944_track_n_s.jpg
+map_d textures/ussr_t_34_1944_track_c_a.png
+
+newmtl b721fab2-5c6f-4f21-9a40-f2be6f7fa128
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/t_54_1947_gun_c_ussr_camo_green.jpg
+map_Ks textures/t_54_1947_gun_n_s.jpg
+
+newmtl bfa5c0cb-e854-441f-87f8-cfb0d93b3343
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd textures/mg_dshkm_c.jpg
+map_Ks textures/mg_dshkm_n_s.jpg
+map_d textures/mg_dshkm_c_a.png
+
+newmtl cedfd48b-d3f9-42e4-b036-8817b7bb5e28
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/t_34_85_zis_53_body_c_ussr_camo_green.jpg
+map_Ks textures/t_34_85_zis_53_body_n_s.jpg
+
+newmtl dcec6d43-eb65-4277-bb63-6daadfd79232
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/t_54_1947_turret_c_ussr_camo_green.jpg
+map_Ks textures/t_54_1947_turret_n_s.jpg
+
+newmtl f404af6b-5f4c-43de-b13c-138d315ea94b
+Ns 29.999998
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd textures/ussr_t_34_1944_track_c.jpg
+map_Ks textures/ussr_t_34_1944_track_n_s.jpg
+map_d textures/ussr_t_34_1944_track_c_a.png
