@@ -1,5 +1,7 @@
 # T-34-54 for Gunner, HEAT, PC!
 
+**FOR TRANSPARENCY. THIS MODE IS FULLY VIBECODED**
+
 A standalone vehicle mod by **0nE**. The T-34-54 combines a T-34-85 hull and running gear with a T-54 (1947)-style turret and 100 mm D-10T gun. It is a fictional hybrid, not a verified historical vehicle.
 
 ## Installation
